@@ -2,6 +2,9 @@
 
 A mesmerizing interactive 3D experience built with **Next.js**, **React Three Fiber**, and **WebGL**. This project features a low-poly fantasy rune stone enveloped in a dynamic, interactive smoke/fluid simulation that responds to user interaction.
 
+<img width="1920" height="1080" alt="Screenshot 2026-04-21 153438" src="https://github.com/user-attachments/assets/018c08ce-82ee-41e2-a272-b5988364f017" />
+
+
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
